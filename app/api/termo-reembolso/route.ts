@@ -24,7 +24,7 @@ export async function POST(req: Request) {
     const pdfBytes = await generateTermoReembolso(reembolso, config);
     const fileName = `termo_reembolso_${slugNome(nome)}.pdf`;
 
-    return new NextResponse(pdfBytes, {
+    return new NextResponse(Buffer.from(pdfBytes), {
       headers: {
         "Content-Type": "application/pdf",
         "Content-Disposition": `attachment; filename="${fileName}"`,
