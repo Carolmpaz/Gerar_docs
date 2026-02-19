@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #C00000;
+  --primary-hover: #9A0000;
+  --black: #000000;
+  --white: #FFFFFF;
+}
+
+body {
+  @apply bg-white text-black antialiased;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

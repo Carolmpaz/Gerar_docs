@@ -1,0 +1,14 @@
+DECLARAÇÃO PARA REEMBOLSO
+
+Eu, {{NOME_DIRETORA}}, CPF nº {{CPF_DIRETORA}}, {{CARGO_DIRETORA}} da empresa júnior {{NOME_ORGANIZACAO}}, CNPJ nº {{CNPJ}}, venho, por meio desta, declarar o reembolso/ressarcimento no valor total de R$ {{VALOR}}, pelas seguintes atividades/serviços prestados:
+{{VALOR}} pago à {{NOME_BENEFICIARIO}}, CPF Nº {{CPF_BENEFICIARIO}}, o qual declara a impossibilidade de emissão de nota fiscal de tal valor para fins fiscais e assina ciência para comprovação do recebimento do valor em questão.
+
+{{CIDADE}}, {{DATA_HOJE}}
+
+
+_______________________________________
+{{NOME_DIRETORA}}
+
+
+___________________________________________________
+{{NOME_BENEFICIARIO}}
